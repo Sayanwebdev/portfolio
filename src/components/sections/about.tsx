@@ -65,26 +65,26 @@ const academics = [
 const certifications = [
   {
     id: 1,
-    title: "AI Tools Workshop (Be10x)",
-    issuer: "Be10x",
-    date: "2024",
-    description: "Completed a workshop focused on using Artificial Intelligence tools to enhance productivity and automate tasks efficiently.",
+    title: "AI Tools and ChatGPT Workshop",
+    issuer: "be10x",
+    date: "Dec 8, 2024",
+    description: "Successfully completed the AI Tools and ChatGPT Workshop. Gained skills to create presentations, analyze data, and write/debug code using AI.",
     image: "/6.jpg",
   },
   {
     id: 2,
-    title: "MATLAB Programming Certification",
-    issuer: "Dr. B. C. Roy Engineering College",
+    title: "MATLAB Programming Add-On Course",
+    issuer: "Dr. B. C. Roy Engineering College (ECE Dept)",
     date: "2024",
-    description: "Gained hands-on experience with MATLAB for engineering problem-solving, data visualization, and signal processing applications.",
+    description: "Completed the official Add-On Course on MATLAB Programming, highlighting skills in computational analysis and engineering problem solving.",
     image: "/7.jpg",
   },
   {
     id: 3,
-    title: "Power BI Workshop (OfficeMaster)",
+    title: "Power BI Workshop",
     issuer: "OfficeMaster",
     date: "Aug 17, 2025",
-    description: "Successfully completed the Power BI Workshop. Skilled in creating AI-powered interactive dashboards in Power BI.",
+    description: "Successfully completed the Power BI Workshop, focusing on creating AI-powered interactive business intelligence dashboards.",
     image: "/10.jpg",
   },
 ];
@@ -109,32 +109,61 @@ export function AboutSection() {
       <div className="container mx-auto px-4 relative">
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           {/* Left Side: Photo Column (Span 4) */}
-          <div className="lg:col-span-4 flex flex-col items-center">
+          <div className="lg:col-span-4 w-full flex flex-col items-center">
             <BlurFade delay={0.1}>
-              <div className="relative">
-                <div className="relative w-72 h-72 sm:w-80 sm:h-80 aspect-square max-w-md mx-auto">
-                  {/* Decorative Glow */}
-                  <div className="absolute -top-4 -left-4 w-24 h-24 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full blur-3xl opacity-30" />
-                  <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-full blur-3xl opacity-30" />
+              <div className="relative w-full max-w-md mx-auto">
+                {/* Decorative Glow behind the card */}
+                <div className="absolute -top-4 -left-4 w-24 h-24 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full blur-3xl opacity-20" />
+                <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-full blur-3xl opacity-20" />
 
-                  {/* Main Image */}
-                  <div className="relative bg-gradient-to-br from-purple-500 via-pink-500 to-blue-500 p-1 rounded-2xl shadow-xl">
-                    <div className="bg-background rounded-2xl overflow-hidden aspect-square relative">
+                {/* Profile & Cover Card */}
+                <div className="relative overflow-hidden rounded-2xl border border-border bg-card shadow-xl transition-all duration-300 hover:shadow-2xl hover:border-primary/20">
+                  {/* Cover Photo */}
+                  <div className="relative h-36 w-full bg-muted overflow-hidden">
+                    <Image
+                      src="/cover%20pic.jpeg"
+                      alt="Sayan Mondal Cover"
+                      fill
+                      priority
+                      className="object-cover transition-transform duration-700 hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-card/80 to-transparent" />
+                  </div>
+
+                  {/* Profile Photo Wrapper */}
+                  <div className="relative flex justify-center">
+                    <div className="relative -mt-16 w-32 h-32 rounded-full border-4 border-card overflow-hidden shadow-lg bg-card group">
                       <Image
-                        src="/0.jpg"
-                        alt="Sayan Mondal"
+                        src="/profile%20pic%20(1).jpeg"
+                        alt="Sayan Mondal Profile"
                         fill
-                        sizes="(max-width: 768px) 280px, 320px"
-                        className="object-cover object-top grayscale hover:grayscale-0 transition-all duration-500"
                         priority
+                        className="object-cover object-center transition-transform duration-500 group-hover:scale-110"
                       />
                     </div>
                   </div>
-                </div>
 
-                <div className="text-center mt-6">
-                  <h3 className="text-2xl font-bold text-foreground">Sayan Mondal</h3>
-                  <p className="text-sm text-muted-foreground mt-1">ECE Student & Software Developer</p>
+                  {/* Card Content */}
+                  <div className="px-6 pb-6 pt-4 text-center">
+                    <h3 className="text-2xl font-bold text-foreground">Sayan Mondal</h3>
+                    <p className="text-sm font-medium text-primary mt-1">ECE Student & Software Developer</p>
+                    <p className="text-xs text-muted-foreground mt-2 px-4 leading-relaxed">
+                      Passionate about building scalable systems, cloud infrastructure automation, and modern web applications.
+                    </p>
+
+                    {/* Quick Stats/Badges */}
+                    <div className="flex justify-center gap-3 mt-4 pt-4 border-t border-border/50">
+                      <span className="text-[11px] font-semibold uppercase tracking-wider px-2 py-1 rounded bg-blue-500/10 text-blue-500 border border-blue-500/20">
+                        DevOps
+                      </span>
+                      <span className="text-[11px] font-semibold uppercase tracking-wider px-2 py-1 rounded bg-purple-500/10 text-purple-500 border border-purple-500/20">
+                        Cloud
+                      </span>
+                      <span className="text-[11px] font-semibold uppercase tracking-wider px-2 py-1 rounded bg-pink-500/10 text-pink-500 border border-pink-500/20">
+                        ECE
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
             </BlurFade>

@@ -32,13 +32,13 @@ export function ExperienceSection() {
           <BlurFade delay={0.3}>
             <MagicCard className="p-4 sm:p-6 md:p-8 bg-card">
               <h3 className="text-xl sm:text-2xl font-bold text-foreground mb-2">
-                BSNL Internship — Network Infrastructure Trainee
+                BSNL Internship — Telecom & Network Infrastructure Trainee
               </h3>
               <p className="text-sm font-medium text-muted-foreground mb-4">
                 <strong>Location:</strong> Burdwan &nbsp; | &nbsp; <strong>Duration:</strong> June–July 2025
               </p>
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-6">
-                Hands-on networking trainee work: optical fiber routing topology configurations, network traffic telemetry logs, and NGN (Next Generation Network) operations. Monitored link reliability, analyzed traffic loads, and automated broadband provisioning pipelines.
+                Hands-on telecom trainee work: optical fiber routing topology configurations, network traffic telemetry logs, and NGN (Next Generation Network) operations. Assisted in testing fiber links, analyzing traffic loads, and learning broadband provisioning procedures.
               </p>
 
               {/* Images Grid - Mobile First */}
@@ -65,8 +65,8 @@ export function ExperienceSection() {
 
               <div className="bg-muted p-4 sm:p-5 rounded-lg mb-4">
                 <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                  <strong>BSNL Internship Certificate</strong> — Successfully completed an internship at BSNL Burdwan.
-                  Received from the <strong>Assistant General Manager (AGM)</strong> for outstanding performance and learning.
+                  <strong>BSNL Vocational Training Certificate</strong> — Successfully completed a vocational training internship at BSNL Burdwan in Optical Fiber Communication, Traffic Control, and Next Generation Network (NGN) technologies.
+                  Received from the <strong>Assistant General Manager (AGM)</strong>.
                 </p>
               </div>
 
@@ -106,20 +106,20 @@ export function ExperienceSection() {
           <BlurFade delay={0.4}>
             <MagicCard className="p-4 sm:p-6 md:p-8 bg-card">
                <h3 className="text-xl sm:text-2xl font-bold text-foreground mb-2">
-                SkillCraft Technology — DevOps Intern
+                SkillCraft Technology — Web Development Intern
               </h3>
               <p className="text-sm font-medium text-muted-foreground mb-4">
                 <strong>Duration:</strong> 01 July–31 July 2024
               </p>
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-6">
-                Configured local Docker dev setups, integrated standard static code verification and format checks into automated GitHub Actions, and managed dependency configuration files.
+                Built responsive web applications, designed user-friendly layouts using front-end technologies (HTML, CSS, JavaScript), and participated in UI/UX improvements.
               </p>
 
               <div className="flex justify-center">
                 <div className="rounded-lg overflow-hidden shadow-md w-full max-w-lg">
                   <Image
                     src="/5.jpg"
-                    alt="SkillCraft Certificate"
+                    alt="SkillCraft Web Development Certificate"
                     width={600}
                     height={400}
                     className="w-full h-auto object-cover"
@@ -133,20 +133,20 @@ export function ExperienceSection() {
           <BlurFade delay={0.5}>
             <MagicCard className="p-4 sm:p-6 md:p-8 bg-card">
               <h3 className="text-xl sm:text-2xl font-bold text-foreground mb-2">
-                Pinnacle Labs — Cloud Automation Intern
+                Pinnacle Labs — Python Development Intern
               </h3>
               <p className="text-sm font-medium text-muted-foreground mb-4">
                 <strong>Duration:</strong> 27 Aug–26 Sept 2025
               </p>
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-6">
-                Developed custom Python automation libraries to stream server log reports, verify disk capacity, and execute daily cloud back-up procedures on remote object storage nodes.
+                Developed functional Python scripts, implemented server-side automation workflows, and contributed to software logic and tasks during a 4-week virtual developer internship.
               </p>
 
               <div className="flex justify-center">
                 <div className="rounded-lg overflow-hidden shadow-md w-full max-w-lg">
                   <Image
                     src="/8.jpg"
-                    alt="Pinnacle Certificate"
+                    alt="Pinnacle Python Development Certificate"
                     width={600}
                     height={400}
                     className="w-full h-auto object-cover"

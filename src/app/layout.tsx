@@ -15,11 +15,17 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://portfolio.sayan.qzz.io"),
   title: "Sayan Mondal | ECE Student & Developer",
   description: "Personal portfolio of Sayan Mondal - 4th year B.Tech (ECE) student at Dr. B. C. Roy Engineering College, Durgapur. Frontend developer, Python enthusiast, and IoT/ML developer.",
   keywords: ["web developer", "frontend", "portfolio", "Python", "Java", "IoT", "Machine Learning", "ESP32", "Next.js"],
   authors: [{ name: "Sayan Mondal" }],
   creator: "Sayan Mondal",
+  icons: {
+    icon: "/profile%20pic%20(1).jpeg",
+    shortcut: "/profile%20pic%20(1).jpeg",
+    apple: "/profile%20pic%20(1).jpeg",
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -27,12 +33,21 @@ export const metadata: Metadata = {
     title: "Sayan Mondal | ECE Student & Developer",
     description: "Personal portfolio of Sayan Mondal - Frontend developer, Python enthusiast, and IoT/ML developer.",
     siteName: "Sayan Mondal Portfolio",
+    images: [
+      {
+        url: "/profile%20pic%20(1).jpeg",
+        width: 800,
+        height: 800,
+        alt: "Sayan Mondal Profile Image",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Sayan Mondal | ECE Student & Developer",
     description: "Personal portfolio of Sayan Mondal - Frontend developer, Python enthusiast, and IoT/ML developer.",
     creator: "@sayanwebdev",
+    images: ["/profile%20pic%20(1).jpeg"],
   },
   robots: {
     index: true,

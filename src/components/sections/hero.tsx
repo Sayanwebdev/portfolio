@@ -1,8 +1,8 @@
 "use client";
 
-import { useMemo } from "react";
-import { motion } from "framer-motion";
-import { ArrowDown, Github, Linkedin, Mail, Download } from "lucide-react";
+import { useMemo, useState, useRef, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { ArrowDown, Github, Linkedin, Mail, Download, ChevronDown, Briefcase, Cpu } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { BlurFade } from "@/components/ui/blur-fade";
@@ -18,6 +18,20 @@ const socialLinks = [
 
 export function HeroSection() {
   const { resolvedTheme } = useTheme();
+  const [isOpen, setIsOpen] = useState(false);
+  const dropdownRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    function handleClickOutside(event: MouseEvent) {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
+        setIsOpen(false);
+      }
+    }
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => {
+      document.removeEventListener("mousedown", handleClickOutside);
+    };
+  }, []);
   
   const particleColor = useMemo(() => {
     return resolvedTheme === "dark" ? "#ffffff" : "#000000";
@@ -90,16 +104,63 @@ export function HeroSection() {
           {/* CTA Buttons */}
           <BlurFade delay={0.5}>
             <div className="flex flex-wrap justify-center gap-4">
-              <Button
-                asChild
-                size="lg"
-                className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800"
-              >
-                <Link href="/Sayan's_resume.pdf" download>
+              <div className="relative" ref={dropdownRef}>
+                <Button
+                  onClick={() => setIsOpen(!isOpen)}
+                  size="lg"
+                  className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-medium shadow-lg hover:shadow-blue-500/20 transition-all duration-300 cursor-pointer"
+                >
                   <Download className="mr-2 h-4 w-4" />
                   Download Resume
-                </Link>
-              </Button>
+                  <ChevronDown className={`ml-1 h-4 w-4 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`} />
+                </Button>
+
+                <AnimatePresence>
+                  {isOpen && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 10, scale: 0.95 }}
+                      animate={{ opacity: 1, y: 0, scale: 1 }}
+                      exit={{ opacity: 0, y: 10, scale: 0.95 }}
+                      transition={{ duration: 0.15 }}
+                      className="absolute left-1/2 -translate-x-1/2 mt-2 w-64 rounded-xl border border-border bg-popover p-2 text-popover-foreground shadow-xl z-50 focus:outline-none"
+                    >
+                      <div className="text-xs font-semibold text-muted-foreground px-3 py-2 border-b border-border/50 mb-1">
+                        Select Resume Version
+                      </div>
+                      
+                      <Link
+                        href="/Sayan's_resume.pdf"
+                        download
+                        onClick={() => setIsOpen(false)}
+                        className="flex items-center gap-3 w-full px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-accent hover:text-accent-foreground transition-colors group"
+                      >
+                        <div className="flex items-center justify-center w-8 h-8 rounded-md bg-blue-500/10 text-blue-500 group-hover:bg-blue-500 group-hover:text-white transition-colors">
+                          <Briefcase className="h-4 w-4" />
+                        </div>
+                        <div className="flex flex-col text-left">
+                          <span className="font-semibold text-foreground">General Resume</span>
+                          <span className="text-[11px] text-muted-foreground font-normal">For general developer roles</span>
+                        </div>
+                      </Link>
+
+                      <Link
+                        href="/devops_resume.pdf"
+                        download
+                        onClick={() => setIsOpen(false)}
+                        className="flex items-center gap-3 w-full px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-accent hover:text-accent-foreground transition-colors group"
+                      >
+                        <div className="flex items-center justify-center w-8 h-8 rounded-md bg-purple-500/10 text-purple-500 group-hover:bg-purple-500 group-hover:text-white transition-colors">
+                          <Cpu className="h-4 w-4" />
+                        </div>
+                        <div className="flex flex-col text-left">
+                          <span className="font-semibold text-foreground">DevOps Resume</span>
+                          <span className="text-[11px] text-muted-foreground font-normal">For SRE, DevOps & Cloud roles</span>
+                        </div>
+                      </Link>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
               <Button
                 asChild
                 size="lg"

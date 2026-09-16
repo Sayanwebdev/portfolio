@@ -39,10 +39,10 @@ const skillCategories = [
 ];
 
 const technologies = [
-  "AWS", "GCP", "Terraform", "Docker", "Kubernetes", "Helm", 
-  "GitHub Actions", "Git", "GitOps", "ArgoCD", "Linux", "Bash", 
-  "Python", "Prometheus", "Grafana", "DevOps", "CI/CD", "Nginx", 
-  "SRE", "Ansible",
+  "VLSI Design", "IC Fabrication", "Microelectronics", "AWS", "GCP", 
+  "Terraform", "Docker", "Kubernetes", "Helm", "GitHub Actions", "Git", 
+  "GitOps", "ArgoCD", "Linux", "Bash", "Python", "Prometheus", "Grafana", 
+  "DevOps", "CI/CD", "Nginx", "MATLAB",
 ];
 
 export function SkillsSection() {

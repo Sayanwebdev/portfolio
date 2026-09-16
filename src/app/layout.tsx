@@ -16,9 +16,9 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://portfolio.sayan.qzz.io"),
-  title: "Sayan Mondal | ECE Student & Developer",
-  description: "Personal portfolio of Sayan Mondal - 4th year B.Tech (ECE) student at Dr. B. C. Roy Engineering College, Durgapur. Frontend developer, Python enthusiast, and IoT/ML developer.",
-  keywords: ["web developer", "frontend", "portfolio", "Python", "Java", "IoT", "Machine Learning", "ESP32", "Next.js"],
+  title: "Sayan Mondal | VLSI & Microelectronics | IC Fab & VLSI Design",
+  description: "Personal portfolio of Sayan Mondal - M.Tech scholar in VLSI & Microelectronics. Specializing in IC fabrication, VLSI design, semiconductor devices, software automation, and cloud DevOps.",
+  keywords: ["VLSI", "IC Fabrication", "Microelectronics", "VLSI Design", "Semiconductor", "DevOps", "Cloud", "Next.js", "Python"],
   authors: [{ name: "Sayan Mondal" }],
   creator: "Sayan Mondal",
   icons: {
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://portfolio.sayan.qzz.io",
-    title: "Sayan Mondal | ECE Student & Developer",
-    description: "Personal portfolio of Sayan Mondal - Frontend developer, Python enthusiast, and IoT/ML developer.",
+    title: "Sayan Mondal | VLSI & Microelectronics | IC Fab & VLSI Design",
+    description: "Personal portfolio of Sayan Mondal - M.Tech in VLSI & Microelectronics, IC Fabrication, VLSI Design, and Cloud Automation.",
     siteName: "Sayan Mondal Portfolio",
     images: [
       {

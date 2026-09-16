@@ -17,6 +17,11 @@ const tabs = [
 
 const highlights = [
   {
+    icon: Cpu,
+    title: "VLSI & IC Fabrication",
+    description: "Designing integrated circuits and researching IC fabrication methodologies",
+  },
+  {
     icon: GitBranch,
     title: "CI/CD Pipelines",
     description: "Automating testing and build workflows with GitHub Actions",
@@ -27,11 +32,6 @@ const highlights = [
     description: "Declarative cloud provisioning using Terraform",
   },
   {
-    icon: Cpu,
-    title: "Containers & K8s",
-    description: "Dockerizing applications and orchestrating on Kubernetes",
-  },
-  {
     icon: Terminal,
     title: "Automation Scripting",
     description: "Writing robust automation scripts in Bash & Python",
@@ -40,10 +40,17 @@ const highlights = [
 
 const academics = [
   {
-    degree: "B.Tech (ECE)",
-    institution: "Dr. B. C. Roy Engineering College, Durgapur",
+    degree: "M.Tech in VLSI & Microelectronics",
+    institution: "Department of VLSI & Microelectronics",
     status: "ongoing",
-    details: "Focusing on electronics, digital networks, software automation, and cloud system topologies.",
+    details: "Currently pursuing M.Tech focusing on VLSI design, IC fabrication, microelectronics technology, and semiconductor device engineering.",
+    icon: "🔬",
+  },
+  {
+    degree: "B.Tech in ECE",
+    institution: "Dr. B. C. Roy Engineering College, Durgapur",
+    status: "completed",
+    details: "Completed undergraduate degree in Electronics & Communication Engineering with focus on core electronics, digital systems, and automation.",
     icon: "🎓",
   },
   {
@@ -146,21 +153,21 @@ export function AboutSection() {
                   {/* Card Content */}
                   <div className="px-6 pb-6 pt-4 text-center">
                     <h3 className="text-2xl font-bold text-foreground">Sayan Mondal</h3>
-                    <p className="text-sm font-medium text-primary mt-1">ECE Student & Software Developer</p>
+                    <p className="text-sm font-medium text-primary mt-1">M.Tech Scholar | VLSI & Microelectronics</p>
                     <p className="text-xs text-muted-foreground mt-2 px-4 leading-relaxed">
-                      Passionate about building scalable systems, cloud infrastructure automation, and modern web applications.
+                      Completed B.Tech and currently pursuing M.Tech in VLSI & Microelectronics. Specializing in IC Fabrication, VLSI Design, and Cloud/DevOps.
                     </p>
 
                     {/* Quick Stats/Badges */}
                     <div className="flex justify-center gap-3 mt-4 pt-4 border-t border-border/50">
-                      <span className="text-[11px] font-semibold uppercase tracking-wider px-2 py-1 rounded bg-blue-500/10 text-blue-500 border border-blue-500/20">
-                        DevOps
-                      </span>
                       <span className="text-[11px] font-semibold uppercase tracking-wider px-2 py-1 rounded bg-purple-500/10 text-purple-500 border border-purple-500/20">
-                        Cloud
+                        VLSI
+                      </span>
+                      <span className="text-[11px] font-semibold uppercase tracking-wider px-2 py-1 rounded bg-blue-500/10 text-blue-500 border border-blue-500/20">
+                        IC Fab
                       </span>
                       <span className="text-[11px] font-semibold uppercase tracking-wider px-2 py-1 rounded bg-pink-500/10 text-pink-500 border border-pink-500/20">
-                        ECE
+                        DevOps
                       </span>
                     </div>
                   </div>
@@ -238,10 +245,10 @@ export function AboutSection() {
                           by="word"
                           className="text-lg"
                         >
-                          I am a B.Tech student majoring in Electronics and Communication Engineering (ECE) at Dr. B. C. Roy Engineering College, Durgapur. I specialize in DevOps and cloud systems, configuring CI/CD pipelines, automating deployments, and maintaining serverless and containerized microservices.
+                          Having completed my B.Tech in Electronics and Communication Engineering (ECE), I am currently pursuing my M.Tech in the Department of VLSI & Microelectronics. My current core focus and research center on IC Fabrication, VLSI Design, semiconductor devices, and microelectronics technology.
                         </TextAnimate>
                         <p>
-                          My core project work involves designing and hosting high-availability web services, integrating GitOps pipelines (ArgoCD & Kubernetes), and writing Infrastructure as Code configurations (Terraform) to orchestrate multi-region cloud applications.
+                          Alongside my specialization in microelectronics and IC fabrication, I maintain active project work in cloud infrastructure automation, CI/CD deployment pipelines (ArgoCD & Kubernetes), Infrastructure as Code (Terraform), and full-stack software development.
                         </p>
                       </div>
 

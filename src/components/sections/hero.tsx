@@ -97,7 +97,7 @@ export function HeroSection() {
           {/* Description */}
           <BlurFade delay={0.4}>
             <p className="max-w-2xl text-lg text-muted-foreground">
-              B.Tech student at Dr. B. C. Roy Engineering College, Durgapur. Focused on automating deployments, provisioning secure Cloud Infrastructure (IaC), orchestrating containers, and establishing robust CI/CD pipelines.
+              M.Tech Scholar in VLSI & Microelectronics (Completed B.Tech in ECE). Focused on IC Fabrication, VLSI Design, Cloud Infrastructure, and Software Automation.
             </p>
           </BlurFade>
 

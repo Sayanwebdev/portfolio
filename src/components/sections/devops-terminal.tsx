@@ -82,9 +82,9 @@ export function DevopsTerminalSection() {
           { text: "🧬 BIOGRAPHY & BACKGROUND", type: "system" },
           { text: "========================================", type: "output" },
           { text: "Name:        Sayan Mondal", type: "output" },
-          { text: "Degree:      B.Tech in ECE (4th Year)", type: "output" },
-          { text: "College:     Dr. B. C. Roy Engineering College, Durgapur", type: "output" },
-          { text: "Focus:       Full Stack Web Development, Python, and DevOps engineering.", type: "output" },
+          { text: "Degree:      M.Tech in VLSI & Microelectronics (B.Tech Completed)", type: "output" },
+          { text: "Dept:        VLSI & Microelectronics Department", type: "output" },
+          { text: "Focus:       IC Fabrication, VLSI Design, Cloud Infrastructure & Automation.", type: "output" },
           { text: "Project:     Predictive Energy Management System (PEMS) utilizing ESP32 & LSTM.", type: "output" },
         ];
         break;

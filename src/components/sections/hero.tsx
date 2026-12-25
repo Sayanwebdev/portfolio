@@ -2,7 +2,7 @@
 
 import { useMemo, useState, useRef, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowDown, Github, Linkedin, Mail, Download, ChevronDown, Briefcase, Cpu } from "lucide-react";
+import { ArrowDown, Github, Linkedin, Mail, Download, ChevronDown, Briefcase, Microchip, Terminal } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { BlurFade } from "@/components/ui/blur-fade";
@@ -80,11 +80,11 @@ export function HeroSection() {
               </span>
               <TypingAnimation
                 words={[
-                  "DevOps Engineer",
-                  "Cloud Engineer",
+                  "VLSI Design Engineer",
+                  "Microelectronics & IC Fab Scholar",
+                  "Analog & Digital IC Designer",
+                  "DevOps & Cloud Engineer",
                   "Automation Specialist",
-                  "Site Reliability Engineer",
-                  "Platform Engineer",
                 ]}
                 className="text-xl md:text-2xl font-semibold text-primary ml-2"
                 duration={100}
@@ -122,41 +122,71 @@ export function HeroSection() {
                       animate={{ opacity: 1, y: 0, scale: 1 }}
                       exit={{ opacity: 0, y: 10, scale: 0.95 }}
                       transition={{ duration: 0.15 }}
-                      className="absolute left-1/2 -translate-x-1/2 mt-2 w-64 rounded-xl border border-border bg-popover p-2 text-popover-foreground shadow-xl z-50 focus:outline-none"
+                      className="absolute left-1/2 -translate-x-1/2 mt-2 w-72 sm:w-80 rounded-xl border border-border bg-popover p-2.5 text-popover-foreground shadow-xl z-50 focus:outline-none"
                     >
-                      <div className="text-xs font-semibold text-muted-foreground px-3 py-2 border-b border-border/50 mb-1">
-                        Select Resume Version
+                      {/* Section 1: Primary Resume */}
+                      <div className="px-2.5 pt-1 pb-1.5 flex items-center justify-between">
+                        <span className="text-[11px] font-semibold uppercase tracking-wider text-primary">
+                          Primary Resume
+                        </span>
+                        <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-primary/10 text-primary border border-primary/20">
+                          Recommended
+                        </span>
                       </div>
-                      
-                      <Link
-                        href="/Sayan's_resume.pdf"
-                        download
-                        onClick={() => setIsOpen(false)}
-                        className="flex items-center gap-3 w-full px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-accent hover:text-accent-foreground transition-colors group"
-                      >
-                        <div className="flex items-center justify-center w-8 h-8 rounded-md bg-blue-500/10 text-blue-500 group-hover:bg-blue-500 group-hover:text-white transition-colors">
-                          <Briefcase className="h-4 w-4" />
-                        </div>
-                        <div className="flex flex-col text-left">
-                          <span className="font-semibold text-foreground">General Resume</span>
-                          <span className="text-[11px] text-muted-foreground font-normal">For general developer roles</span>
-                        </div>
-                      </Link>
 
-                      <Link
-                        href="/devops_resume.pdf"
-                        download
+                      <a
+                        href="/Vlsi_rasume.pdf"
+                        download="Sayan_Mondal_VLSI_Resume.pdf"
                         onClick={() => setIsOpen(false)}
-                        className="flex items-center gap-3 w-full px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-accent hover:text-accent-foreground transition-colors group"
+                        className="flex items-center gap-3 w-full px-3 py-2.5 rounded-lg text-sm font-medium bg-primary/5 border border-primary/20 hover:bg-primary/10 hover:border-primary/40 transition-colors group"
                       >
-                        <div className="flex items-center justify-center w-8 h-8 rounded-md bg-purple-500/10 text-purple-500 group-hover:bg-purple-500 group-hover:text-white transition-colors">
-                          <Cpu className="h-4 w-4" />
+                        <div className="flex items-center justify-center w-9 h-9 rounded-md bg-gradient-to-br from-cyan-500/20 to-blue-600/20 text-cyan-500 group-hover:from-cyan-500 group-hover:to-blue-600 group-hover:text-white transition-colors shrink-0">
+                          <Microchip className="h-4 w-4" />
                         </div>
                         <div className="flex flex-col text-left">
-                          <span className="font-semibold text-foreground">DevOps Resume</span>
-                          <span className="text-[11px] text-muted-foreground font-normal">For SRE, DevOps & Cloud roles</span>
+                          <span className="font-semibold text-foreground">VLSI &amp; Microelectronics</span>
+                          <span className="text-[11px] text-muted-foreground font-normal">
+                            Analog/Digital VLSI, Cadence, Synopsys, Vivado &amp; TCAD
+                          </span>
                         </div>
-                      </Link>
+                      </a>
+
+                      {/* Section 2: Secondary Resumes */}
+                      <div className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground px-2.5 pt-3 pb-1.5 mt-2 border-t border-border/50">
+                        Secondary Resumes
+                      </div>
+
+                      <div className="space-y-1">
+                        <a
+                          href="/devops_resume.pdf"
+                          download="Sayan_Mondal_DevOps_Resume.pdf"
+                          onClick={() => setIsOpen(false)}
+                          className="flex items-center gap-3 w-full px-3 py-2 rounded-lg text-sm font-medium hover:bg-accent hover:text-accent-foreground transition-colors group"
+                        >
+                          <div className="flex items-center justify-center w-8 h-8 rounded-md bg-purple-500/10 text-purple-500 group-hover:bg-purple-500 group-hover:text-white transition-colors shrink-0">
+                            <Terminal className="h-4 w-4" />
+                          </div>
+                          <div className="flex flex-col text-left">
+                            <span className="font-semibold text-foreground">DevOps Resume</span>
+                            <span className="text-[11px] text-muted-foreground font-normal">For SRE, DevOps &amp; Cloud roles</span>
+                          </div>
+                        </a>
+
+                        <a
+                          href="/Sayan's_resume.pdf"
+                          download="Sayan_Mondal_General_Resume.pdf"
+                          onClick={() => setIsOpen(false)}
+                          className="flex items-center gap-3 w-full px-3 py-2 rounded-lg text-sm font-medium hover:bg-accent hover:text-accent-foreground transition-colors group"
+                        >
+                          <div className="flex items-center justify-center w-8 h-8 rounded-md bg-blue-500/10 text-blue-500 group-hover:bg-blue-500 group-hover:text-white transition-colors shrink-0">
+                            <Briefcase className="h-4 w-4" />
+                          </div>
+                          <div className="flex flex-col text-left">
+                            <span className="font-semibold text-foreground">General Resume</span>
+                            <span className="text-[11px] text-muted-foreground font-normal">For general developer roles</span>
+                          </div>
+                        </a>
+                      </div>
                     </motion.div>
                   )}
                 </AnimatePresence>

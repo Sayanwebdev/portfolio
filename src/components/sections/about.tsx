@@ -126,20 +126,20 @@ export function AboutSection() {
                 {/* Profile & Cover Card */}
                 <div className="relative overflow-hidden rounded-2xl border border-border bg-card shadow-xl transition-all duration-300 hover:shadow-2xl hover:border-primary/20">
                   {/* Cover Photo */}
-                  <div className="relative h-36 w-full bg-muted overflow-hidden">
+                  <div className="relative aspect-[3/1] w-full bg-muted overflow-hidden">
                     <Image
                       src="/cover-pic.jpeg"
                       alt="Sayan Mondal Cover"
                       fill
                       priority
-                      className="object-cover transition-transform duration-700 hover:scale-105"
+                      className="object-cover object-center transition-transform duration-700 hover:scale-105"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-card/80 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-card/60 via-transparent to-transparent" />
                   </div>
 
                   {/* Profile Photo Wrapper */}
                   <div className="relative flex justify-center">
-                    <div className="relative -mt-16 w-32 h-32 rounded-full border-4 border-card overflow-hidden shadow-lg bg-card group">
+                    <div className="relative -mt-12 sm:-mt-14 w-28 h-28 sm:w-32 sm:h-32 rounded-full border-4 border-card overflow-hidden shadow-lg bg-card group">
                       <Image
                         src="/profile-pic.jpeg"
                         alt="Sayan Mondal Profile"

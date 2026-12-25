@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   authors: [{ name: "Sayan Mondal" }],
   creator: "Sayan Mondal",
   icons: {
-    icon: "/profile%20pic%20(1).jpeg",
-    shortcut: "/profile%20pic%20(1).jpeg",
-    apple: "/profile%20pic%20(1).jpeg",
+    icon: "/profile-pic.jpeg",
+    shortcut: "/profile-pic.jpeg",
+    apple: "/profile-pic.jpeg",
   },
   openGraph: {
     type: "website",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     siteName: "Sayan Mondal Portfolio",
     images: [
       {
-        url: "/profile%20pic%20(1).jpeg",
+        url: "/profile-pic.jpeg",
         width: 800,
         height: 800,
         alt: "Sayan Mondal Profile Image",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     title: "Sayan Mondal | ECE Student & Developer",
     description: "Personal portfolio of Sayan Mondal - Frontend developer, Python enthusiast, and IoT/ML developer.",
     creator: "@sayanwebdev",
-    images: ["/profile%20pic%20(1).jpeg"],
+    images: ["/profile-pic.jpeg"],
   },
   robots: {
     index: true,

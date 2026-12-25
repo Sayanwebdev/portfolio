@@ -128,7 +128,7 @@ export function AboutSection() {
                   {/* Cover Photo */}
                   <div className="relative h-36 w-full bg-muted overflow-hidden">
                     <Image
-                      src="/cover%20pic.jpeg"
+                      src="/cover-pic.jpeg"
                       alt="Sayan Mondal Cover"
                       fill
                       priority
@@ -141,7 +141,7 @@ export function AboutSection() {
                   <div className="relative flex justify-center">
                     <div className="relative -mt-16 w-32 h-32 rounded-full border-4 border-card overflow-hidden shadow-lg bg-card group">
                       <Image
-                        src="/profile%20pic%20(1).jpeg"
+                        src="/profile-pic.jpeg"
                         alt="Sayan Mondal Profile"
                         fill
                         priority

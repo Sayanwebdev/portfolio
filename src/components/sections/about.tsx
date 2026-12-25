@@ -128,7 +128,7 @@ export function AboutSection() {
                   {/* Cover Photo */}
                   <div className="relative aspect-[3/1] w-full bg-muted overflow-hidden">
                     <Image
-                      src="/cover-pic.jpeg"
+                      src="/cover-vlsi.jpeg"
                       alt="Sayan Mondal Cover"
                       fill
                       priority

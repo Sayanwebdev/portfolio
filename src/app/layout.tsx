@@ -15,7 +15,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://portfolio.sayan.qzz.io"),
+  metadataBase: new URL("https://smops.in"),
+  alternates: {
+    canonical: "/",
+  },
   title: "Sayan Mondal | VLSI & Microelectronics | IC Fab & VLSI Design",
   description: "Personal portfolio of Sayan Mondal - M.Tech scholar in VLSI & Microelectronics. Specializing in IC fabrication, VLSI design, semiconductor devices, software automation, and cloud DevOps.",
   keywords: ["VLSI", "IC Fabrication", "Microelectronics", "VLSI Design", "Semiconductor", "DevOps", "Cloud", "Next.js", "Python"],
@@ -29,15 +32,15 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://portfolio.sayan.qzz.io",
+    url: "https://smops.in",
     title: "Sayan Mondal | VLSI & Microelectronics | IC Fab & VLSI Design",
     description: "Personal portfolio of Sayan Mondal - M.Tech in VLSI & Microelectronics, IC Fabrication, VLSI Design, and Cloud Automation.",
     siteName: "Sayan Mondal Portfolio",
     images: [
       {
         url: "/profile-pic.jpeg",
-        width: 800,
-        height: 800,
+        width: 1254,
+        height: 1254,
         alt: "Sayan Mondal Profile Image",
       },
     ],
